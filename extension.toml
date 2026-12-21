@@ -1,0 +1,13 @@
+id = "csharp-probatum-lsp"
+name = "CSharp Probatum"
+version = "0.1.0"
+schema_version = 1
+authors = ["Atypical Consulting"]
+description = "C# with contracts that the compiler proves: the language server of Probatum."
+repository = "https://github.com/Atypical-Consulting/zed-probatum"
+
+# The language "CSharp" comes from the extension "C#". The server starts only in the projects that name it.
+[language_servers.csharp-probatum]
+name = "CSharp Probatum"
+languages = ["CSharp"]
+opt_in_languages = ["CSharp"]
